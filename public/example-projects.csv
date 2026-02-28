@@ -1,0 +1,11 @@
+project_name,description,author,group_members,year,semester,tech_stack,github_link
+"Student Management System","A comprehensive system for managing student records, enrollment, and grades","John Doe","Jane Smith;Bob Wilson;Sarah Johnson",1,2,"Python;Flask;MySQL;Bootstrap","https://github.com/ucspyay/student-management"
+"E-Commerce Platform","Full-stack e-commerce application with product catalog, shopping cart, and payment integration","Alice Brown","Charlie Chen;Diana Lee",2,3,"React;Node.js;Express;PostgreSQL;Stripe","https://github.com/ucspyay/ecommerce-platform"
+"Hospital Management System","Desktop application for managing hospital operations, patient records, and appointments","Mike Wilson","Emma Davis;Frank Garcia",2,4,"Java;JavaFX;MySQL;JDBC","https://github.com/ucspyay/hospital-management"
+"Weather Application","Real-time weather application with location-based forecasts and alerts","Sophia Martinez","","1,1,"React;OpenWeatherMap API;Tailwind CSS","https://github.com/ucspyay/weather-app"
+"Blog Platform","Serverless blogging platform with user authentication and content management","James Taylor","Lisa Anderson;Kevin White",3,5,"Next.js;Supabase;Tailwind CSS;PostgreSQL","https://github.com/ucspyay/blog-platform"
+"To-Do Task Manager","Mobile-friendly task management application with categories and reminders","Rachel Green","","1,2,"React Native;Firebase;Firestore","https://github.com/ucspyay/todo-manager"
+"Inventory Management System","Desktop application for managing warehouse inventory and stock levels","David Lee","Emma Wilson;George Harris",3,6,"C#;WinForms;MSSQL;Entity Framework","https://github.com/ucspyay/inventory-system"
+"Social Media Dashboard","Analytics dashboard for social media metrics and content management","Olivia Jackson","Nathan Moore;Patricia Taylor",4,7,"React;Python;FastAPI;PostgreSQL;Chart.js","https://github.com/ucspyay/social-dashboard"
+"Online Exam System","Platform for conducting online exams with real-time monitoring and result analysis","Thomas Anderson","Jasmine Martinez;Kevin Brown",2,4,"PHP;Laravel;MySQL;Vue.js","https://github.com/ucspyay/online-exam"
+"Fitness Tracking App","Mobile application for tracking workouts, nutrition, and health metrics","Victoria Lopez","","2,3,"Kotlin;Room Database;Firebase;Material Design","https://github.com/ucspyay/fitness-tracker"
